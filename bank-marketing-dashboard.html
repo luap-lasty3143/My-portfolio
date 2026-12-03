@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Marketing Intelligence Dashboard</title>
+
+    <link rel="stylesheet" href="bank-marketing.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">FINANCIAL INTELLIGENCE</div>
+        <a href="index.html" class="back-link">← My Portfolio</a>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="intro">
+            <p class="eyebrow">DATA ANALYTICS PROJECT</p>
+            <h1>Bank Marketing Intelligence</h1>
+            <p>
+                Understanding customer behaviour, subscription patterns
+                and marketing campaign performance through data.
+            </p>
+            <span class="status" id="dataStatus">Loading dataset...</span>
+        </section>
+
+        <section class="kpi-grid">
+            <div class="kpi-card">
+                <p>Total Customers</p>
+                <h2 id="totalCustomers">—</h2>
+            </div>
+
+            <div class="kpi-card">
+                <p>Subscribers</p>
+                <h2 id="totalSubscribers">—</h2>
+            </div>
+
+            <div class="kpi-card">
+                <p>Subscription Rate</p>
+                <h2 id="subscriptionRate">—</h2>
+            </div>
+
+            <div class="kpi-card">
+                <p>Average Balance</p>
+                <h2 id="averageBalance">—</h2>
+            </div>
+        </section>
+
+        <section class="chart-grid">
+
+            <div class="chart-card">
+                <h3>Subscription Rate by Occupation</h3>
+                <p>Percentage of customers subscribing in each occupation group.</p>
+                <canvas id="occupationChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Customer Balance Distribution</h3>
+                <p>Distribution of customer account balances.</p>
+                <canvas id="balanceChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Subscription Status</h3>
+                <p>Comparison of subscribers and non-subscribers.</p>
+                <canvas id="subscriptionChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Correlation Heatmap</h3>
+                <p>Relationships between selected numerical variables.</p>
+                <div id="correlationTable"></div>
+            </div>
+
+        </section>
+
+        <section class="insights">
+            <h2>Business Insights</h2>
+            <div id="businessInsights">
+                <p>Insights will appear after the dataset loads.</p>
+            </div>
+        </section>
+
+        <section class="methodology">
+            <h2>Project Methodology</h2>
+            <p>
+                The project uses Python, Pandas, NumPy and statistical
+                analysis to explore customer characteristics and
+                marketing campaign outcomes.
+            </p>
+            <a href="https://github.com/luap-lasty3143/bank_marketing_analysis"
+               target="_blank" rel="noopener">
+                Explore the Python analysis on GitHub →
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Bank Marketing Intelligence Dashboard | Financial Engineering Portfolio</p>
+    </footer>
+
+    <script src="bank-marketing.js"></script>
+
+</body>
+</html>
