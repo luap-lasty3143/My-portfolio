@@ -1,0 +1,235 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #0b1120;
+    --surface: #151f32;
+    --border: #26344b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --green: #34d399;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--accent);
+}
+
+.back-link {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: var(--accent);
+}
+
+.dashboard {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 24px;
+}
+
+.intro {
+    margin-bottom: 38px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.intro h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 12px 0;
+    line-height: 1.2;
+}
+
+.intro > p:not(.eyebrow) {
+    color: var(--muted);
+    max-width: 650px;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--green);
+    font-size: 12px;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.kpi-card,
+.chart-card,
+.insights,
+.methodology {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.kpi-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.kpi-card h2 {
+    font-size: 30px;
+    margin-top: 12px;
+    color: var(--accent);
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.chart-card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.chart-card > p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.chart-card canvas {
+    max-height: 300px;
+}
+
+.insights,
+.methodology {
+    margin-top: 25px;
+}
+
+.insights h2,
+.methodology h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+#businessInsights {
+    display: grid;
+    gap: 12px;
+}
+
+.insight-item {
+    padding: 14px;
+    background: #1d2b40;
+    border-radius: 9px;
+    border-left: 3px solid var(--accent);
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.methodology p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.methodology a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.methodology a:hover {
+    text-decoration: underline;
+}
+
+#correlationTable {
+    overflow-x: auto;
+}
+
+#correlationTable table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+#correlationTable th,
+#correlationTable td {
+    border: 1px solid var(--border);
+    padding: 9px;
+    text-align: center;
+}
+
+#correlationTable th {
+    color: var(--accent);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+@media (max-width: 850px) {
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .topbar {
+        padding: 18px;
+    }
+
+    .dashboard {
+        padding: 35px 16px;
+    }
+
+    .kpi-grid {
+        gap: 10px;
+    }
+
+    .kpi-card {
+        padding: 16px;
+    }
+
+    .kpi-card h2 {
+        font-size: 23px;
+    }
+}
