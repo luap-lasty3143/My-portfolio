@@ -237,7 +237,6 @@ fetch(DATA_URL)
     Papa.parse(csv, {
       header: true,
       skipEmptyLines: true,
-      delimiter: ";",
       transformHeader: header => header.trim(),
       complete: result => {
         if (!result.data.length || !result.meta.fields.includes("y")) {
